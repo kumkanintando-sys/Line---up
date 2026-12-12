@@ -1,0 +1,5 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body{@apply bg-cream text-charcoal font-body}
+:focus-visible{outline:3px solid #E87935;outline-offset:2px}
+.field{@apply w-full rounded-lg border border-charcoal/25 bg-white px-4 py-3 text-charcoal}
+.btn{@apply rounded-lg bg-orange px-5 py-3 font-bold text-charcoal}
